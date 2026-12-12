@@ -24,7 +24,6 @@ requirements:
   run:
     - orderly-set >=5.5.0,<6
     - python >=${{ python_min }}
-    - cachebox >=6.1.2,<7
 tests:
   - python:
       imports:

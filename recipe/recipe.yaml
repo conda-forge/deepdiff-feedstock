@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: 9.2.1
+  version: "9.3.0"
 
 package:
   name: deepdiff
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/d/deepdiff/deepdiff-${{ version }}.tar.gz
-  sha256: 6ca37d0c19b6cc75808239992172c9c26942192445073a01a7e58138f5f3594c
+  sha256: 9564b630bf16cdd82e1574ba936964dddc1bfe5eb33da75c33bdd39195c9128b
 
 build:
   number: 0
@@ -24,7 +24,6 @@ requirements:
   run:
     - orderly-set >=5.5.0,<6
     - python >=${{ python_min }}
-    - cachebox >=6.1.2,<7
 tests:
   - python:
       imports:
